@@ -34,6 +34,12 @@ OpenStreetMap / Nominatim Geocoding API: Retrieve real lat, lon, and osm_id for 
 
 ## 4. How The Graph Is Implemented
 
+Graph Modeling: Vertices, Edges & Weights
+Vertices (39 Ports + Node Splitting): Each port v is split into v_in -> v_out with capacity = monthly port berth limit (BPS), plus Super-Source S & Super-Sink T.
+Directed Capacitated Edges (Flow): 95 shipping legs u_out -> v_in weighted by monthly ship capacity (ton/month).
+Undirected Distance Projection (MST): Port pairs weighted by Haversine sea distance (km / nm) & fuel cost index.
+
+
 ## 5. How to Install/Run
 
 ## 6. Sample Cases
